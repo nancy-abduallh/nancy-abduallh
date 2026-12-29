@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="336" viewBox="0 0 960 336" role="img" aria-label="About and Experience">
+  
+  <defs>
+    <linearGradient id="abt-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060a15"/>
+      <stop offset="52%" stop-color="#0a1122"/>
+      <stop offset="100%" stop-color="#0d152c"/>
+    </linearGradient>
+    <linearGradient id="abt-rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.0"/>
+      <stop offset="28%" stop-color="#22d3ee" stop-opacity="0.95"/>
+      <stop offset="72%" stop-color="#6366f1" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.0"/>
+    </linearGradient>
+    <radialGradient id="abt-g1" cx="0.88" cy="0.14" r="0.58">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0a1122" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="abt-g2" cx="0.08" cy="0.92" r="0.52">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.17"/>
+      <stop offset="100%" stop-color="#060a15" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="abt-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#94a3b8" fill-opacity="0.11"/>
+    </pattern>
+    <clipPath id="abt-clip">
+      <rect x="0" y="0" width="960" height="336" rx="18" ry="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#abt-clip)">
+    <rect width="960" height="336" fill="url(#abt-bg)"/>
+    <rect width="960" height="336" fill="url(#abt-grid)"/>
+    <rect width="960" height="336" fill="url(#abt-g1)"/>
+    <rect width="960" height="336" fill="url(#abt-g2)"/>
+    <rect x="0" y="0" width="960" height="1.8" fill="url(#abt-rim)"/>
+
+    <!-- Left column header -->
+    <rect x="28" y="24" width="28" height="22" rx="6" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="42" y="39" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#22d3ee">01</text>
+    <text x="66" y="40" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="0.5" fill="#f8fafc">ABOUT &amp; BACKGROUND</text>
+
+    <!-- Editorial bio -->
+    <text x="28" y="82" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.2" font-weight="600" fill="#e2e8f0">Engineering smart, scalable software across web, mobile &amp; AI.</text>
+    <text x="28" y="110" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#94a3b8">B.Sc. in Computer Science &amp; Artificial Intelligence from Helwan University</text>
+    <text x="28" y="130" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#94a3b8">(AI Dept., Excellent with Honors). I ship bilingual Arabic/English products,</text>
+    <text x="28" y="150" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#94a3b8">Next.js &amp; Laravel architectures, payment integrations, and applied ML systems.</text>
+
+    <!-- Education highlight chip -->
+    <g transform="translate(28, 170)">
+      <rect width="486" height="36" rx="9" fill="#060b18" fill-opacity="0.85" stroke="#1e293b" stroke-width="1"/>
+      <text x="14" y="22" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" fill="#cbd5e1"><tspan fill="#38bdf8" font-weight="700">EDU</tspan><tspan fill="#475569">  |  </tspan>Helwan University · CS &amp; AI (2022–2026)  ·  <tspan fill="#fbbf24" font-weight="700">Honors 3.68</tspan></text>
+    </g>
+
+    <!-- 4 KPI cards -->
+    
+    <g transform="translate(28, 224)">
+      <rect width="114" height="78" rx="12" fill="#060b18" stroke="#1e293b" stroke-width="1"/>
+      <rect x="0" y="0" width="114" height="2" rx="1" fill="#22d3ee" fill-opacity="0.75"/>
+      <text x="14" y="38" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">50+</text>
+      <text x="14" y="59" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.7" letter-spacing="0.8" fill="#22d3ee">PUBLIC REPOS</text>
+    </g>
+    <g transform="translate(152, 224)">
+      <rect width="114" height="78" rx="12" fill="#060b18" stroke="#1e293b" stroke-width="1"/>
+      <rect x="0" y="0" width="114" height="2" rx="1" fill="#34d399" fill-opacity="0.75"/>
+      <text x="14" y="38" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">613</text>
+      <text x="14" y="59" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.7" letter-spacing="0.8" fill="#34d399">COMMITS · 1Y</text>
+    </g>
+    <g transform="translate(276, 224)">
+      <rect width="114" height="78" rx="12" fill="#060b18" stroke="#1e293b" stroke-width="1"/>
+      <rect x="0" y="0" width="114" height="2" rx="1" fill="#fbbf24" fill-opacity="0.75"/>
+      <text x="14" y="38" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">3.68</text>
+      <text x="14" y="59" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.7" letter-spacing="0.8" fill="#fbbf24">GPA · HONORS</text>
+    </g>
+    <g transform="translate(400, 224)">
+      <rect width="114" height="78" rx="12" fill="#060b18" stroke="#1e293b" stroke-width="1"/>
+      <rect x="0" y="0" width="114" height="2" rx="1" fill="#818cf8" fill-opacity="0.75"/>
+      <text x="14" y="38" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">3+ YRS</text>
+      <text x="14" y="59" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.7" letter-spacing="0.8" fill="#818cf8">EXPERIENCE</text>
+    </g>
+
+    <!-- Vertical separator -->
+    <line x1="544" y1="26" x2="544" y2="306" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Right column: Experience timeline -->
+    <text x="570" y="39" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="700" letter-spacing="1.4" fill="#818cf8">EXPERIENCE TIMELINE</text>
+    <text x="932" y="39" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">2025 — 2026</text>
+    <line x1="584" y1="78" x2="584" y2="266" stroke="#1e293b" stroke-width="1.5"/>
+    <g transform="translate(570, 72)">
+      <circle cx="14" cy="6" r="7" fill="#22d3ee" fill-opacity="0.16"/>
+      <circle cx="14" cy="6" r="3.4" fill="#22d3ee"/>
+      <text x="34" y="4" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.8" letter-spacing="0.8" fill="#22d3ee">2026 — NOW</text>
+      <text x="34" y="19" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#f8fafc">Full Stack Engineer</text>
+      <text x="34" y="33" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#94a3b8">Saud Al-Tijariya · Remote</text>
+    </g>
+    <g transform="translate(570, 119)">
+      <circle cx="14" cy="6" r="7" fill="#34d399" fill-opacity="0.16"/>
+      <circle cx="14" cy="6" r="3.4" fill="#34d399"/>
+      <text x="34" y="4" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.8" letter-spacing="0.8" fill="#34d399">2026 — NOW</text>
+      <text x="34" y="19" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#f8fafc">Coding Instructor</text>
+      <text x="34" y="33" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#94a3b8">EYouth · Part-time</text>
+    </g>
+    <g transform="translate(570, 166)">
+      <circle cx="14" cy="6" r="7" fill="#818cf8" fill-opacity="0.16"/>
+      <circle cx="14" cy="6" r="3.4" fill="#818cf8"/>
+      <text x="34" y="4" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.8" letter-spacing="0.8" fill="#818cf8">2026 — NOW</text>
+      <text x="34" y="19" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#f8fafc">ML Intern</text>
+      <text x="34" y="33" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#94a3b8">FlyRank AI · Remote</text>
+    </g>
+    <g transform="translate(570, 213)">
+      <circle cx="14" cy="6" r="7" fill="#38bdf8" fill-opacity="0.16"/>
+      <circle cx="14" cy="6" r="3.4" fill="#38bdf8"/>
+      <text x="34" y="4" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.8" letter-spacing="0.8" fill="#38bdf8">2025 — 2026</text>
+      <text x="34" y="19" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#f8fafc">Generative AI Trainee</text>
+      <text x="34" y="33" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#94a3b8">DEPI &amp; ITI · LLMs &amp; RAG</text>
+    </g>
+    <g transform="translate(570, 260)">
+      <circle cx="14" cy="6" r="7" fill="#fbbf24" fill-opacity="0.16"/>
+      <circle cx="14" cy="6" r="3.4" fill="#fbbf24"/>
+      <text x="34" y="4" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.8" letter-spacing="0.8" fill="#fbbf24">2025</text>
+      <text x="34" y="19" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="700" fill="#f8fafc">Full Stack Intern</text>
+      <text x="34" y="33" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#94a3b8">NTI · Bluezone Web</text>
+    </g>
+
+    <rect x="0.7" y="0.7" width="958.6" height="334.6" rx="17.3" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  </g>
+</svg>

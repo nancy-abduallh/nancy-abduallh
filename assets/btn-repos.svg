@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="226" height="52" viewBox="0 0 226 52" role="img" aria-label="Repositories">
+  <defs>
+    <linearGradient id="br-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#091020"/>
+      <stop offset="100%" stop-color="#0f1830"/>
+    </linearGradient>
+    <radialGradient id="br-glow" cx="0.12" cy="0.5" r="0.65">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#091020" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="br-top" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#818cf8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="br-c"><rect width="226" height="52" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#br-c)">
+    <rect width="226" height="52" fill="url(#br-bg)"/>
+    <rect width="226" height="52" fill="url(#br-glow)"/>
+    <rect x="0" y="0" width="226" height="1.5" fill="url(#br-top)"/>
+    <rect x="12" y="10" width="32" height="32" rx="8" fill="#818cf8" fill-opacity="0.12" stroke="#818cf8" stroke-opacity="0.38" stroke-width="1"/>
+    <g transform="translate(20, 18)"><polyline points="5.2,4.5 1.8,8 5.2,11.5" fill="none" stroke="#818cf8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><polyline points="10.8,4.5 14.2,8 10.8,11.5" fill="none" stroke="#818cf8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><line x1="9.2" y1="3.5" x2="6.8" y2="12.5" stroke="#a5b4fc" stroke-width="1.3" stroke-linecap="round"/></g>
+    <text x="54" y="24" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.8" font-weight="700" letter-spacing="0.3" fill="#f8fafc">Repositories</text>
+    <text x="54" y="39" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.2" fill="#94a3b8">50+ public projects</text>
+    <text x="208" y="31" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#818cf8">↗</text>
+    <rect x="0.6" y="0.6" width="224.8" height="50.8" rx="11.4" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  </g>
+</svg>
