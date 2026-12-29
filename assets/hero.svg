@@ -1,169 +1,136 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="356" viewBox="0 0 960 356" role="img" aria-labelledby="hero-title hero-desc">
-  <title id="hero-title">Nancy Abdullah Fathy — Full-Stack &amp; AI Engineer</title>
-  <desc id="hero-desc">Cinematic dark obsidian GitHub profile hero banner for Nancy Abdullah Fathy.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="356" viewBox="0 0 960 356" role="img" aria-labelledby="ht hd">
+  <title id="ht">Nancy Abdullah Fathy — Full-Stack &amp; AI Engineer</title>
+  <desc id="hd">Luminous light gradient GitHub profile hero banner for Nancy Abdullah Fathy.</desc>
   <defs>
-    <linearGradient id="h-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#040710"/>
-      <stop offset="48%" stop-color="#080e1f"/>
-      <stop offset="100%" stop-color="#0d1633"/>
-    </linearGradient>
-    <radialGradient id="h-spot-c" cx="0.78" cy="0.34" r="0.46">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
-      <stop offset="45%" stop-color="#3b82f6" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#080e1f" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="h-spot-i" cx="0.22" cy="0.16" r="0.48">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22"/>
-      <stop offset="60%" stop-color="#080e1f" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="h-floor-glow" cx="0.5" cy="1.0" r="0.52">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#040710" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="h-beam" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
-      <stop offset="22%" stop-color="#22d3ee" stop-opacity="0.95"/>
-      <stop offset="52%" stop-color="#60a5fa" stop-opacity="1"/>
-      <stop offset="80%" stop-color="#818cf8" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="h-name" x1="0" y1="0" x2="1" y2="0.15">
+    <linearGradient id="lh-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="62%" stop-color="#e2e8f0"/>
-      <stop offset="100%" stop-color="#67e8f9"/>
+      <stop offset="46%" stop-color="#f3f7ff"/>
+      <stop offset="100%" stop-color="#e4eeff"/>
     </linearGradient>
-    <linearGradient id="h-orb" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.85"/>
-      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.85"/>
+    <radialGradient id="lh-orb-1" cx="0.86" cy="0.22" r="0.52">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="52%" stop-color="#38bdf8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lh-orb-2" cx="0.12" cy="0.88" r="0.46">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#818cf8" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lh-beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3730a3"/>
+      <stop offset="35%" stop-color="#4f46e5"/>
+      <stop offset="68%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0891b2"/>
     </linearGradient>
-    <linearGradient id="h-glass" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+    <linearGradient id="lh-name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="52%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#0369a1"/>
     </linearGradient>
-    <clipPath id="h-clip">
-      <rect x="0" y="0" width="960" height="356" rx="20" ry="20"/>
-    </clipPath>
+    <linearGradient id="lh-medallion" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <pattern id="lh-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.95" fill="#64748b" fill-opacity="0.16"/>
+    </pattern>
+    <clipPath id="lh-clip"><rect width="960" height="356" rx="20"/></clipPath>
   </defs>
 
-  <g clip-path="url(#h-clip)">
-    <!-- Base canvas + volumetric lights -->
-    <rect width="960" height="356" fill="url(#h-bg)"/>
-    <rect width="960" height="356" fill="url(#h-spot-i)"/>
-    <rect width="960" height="356" fill="url(#h-spot-c)"/>
-    <rect width="960" height="356" fill="url(#h-floor-glow)"/>
+  <g clip-path="url(#lh-clip)">
+    <rect width="960" height="356" fill="url(#lh-bg)"/>
+    <rect width="960" height="356" fill="url(#lh-dots)"/>
+    <rect width="960" height="356" fill="url(#lh-orb-1)"/>
+    <rect width="960" height="356" fill="url(#lh-orb-2)"/>
+    <line x1="264" y1="264" x2="-240" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="288" y1="264" x2="-160" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="312" y1="264" x2="-80" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="336" y1="264" x2="0" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="360" y1="264" x2="80" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="384" y1="264" x2="160" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="408" y1="264" x2="240" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="432" y1="264" x2="320" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="456" y1="264" x2="400" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="480" y1="264" x2="480" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="504" y1="264" x2="560" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="528" y1="264" x2="640" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="552" y1="264" x2="720" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="576" y1="264" x2="800" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="600" y1="264" x2="880" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="624" y1="264" x2="960" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="648" y1="264" x2="1040" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="672" y1="264" x2="1120" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="696" y1="264" x2="1200" y2="356" stroke="#4f46e5" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="0" y1="280" x2="960" y2="280" stroke="#2563eb" stroke-opacity="0.05" stroke-width="1"/>
+    <line x1="0" y1="300" x2="960" y2="300" stroke="#2563eb" stroke-opacity="0.05" stroke-width="1"/>
+    <line x1="0" y1="322" x2="960" y2="322" stroke="#2563eb" stroke-opacity="0.05" stroke-width="1"/>
+    <line x1="0" y1="344" x2="960" y2="344" stroke="#2563eb" stroke-opacity="0.05" stroke-width="1"/>
 
-    <!-- Perspective horizon grid -->
-    <line x1="300" y1="266" x2="-300" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="318" y1="266" x2="-222" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="336" y1="266" x2="-144" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="354" y1="266" x2="-66" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="372" y1="266" x2="12" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="390" y1="266" x2="90" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="408" y1="266" x2="168" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="426" y1="266" x2="246" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="444" y1="266" x2="324" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="462" y1="266" x2="402" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="480" y1="266" x2="480" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="498" y1="266" x2="558" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="516" y1="266" x2="636" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="534" y1="266" x2="714" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="552" y1="266" x2="792" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="570" y1="266" x2="870" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="588" y1="266" x2="948" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="606" y1="266" x2="1026" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="624" y1="266" x2="1104" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="642" y1="266" x2="1182" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="660" y1="266" x2="1260" y2="356" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
-    <line x1="0" y1="278" x2="960" y2="278" stroke="#38bdf8" stroke-opacity="0.052" stroke-width="1"/>
-    <line x1="0" y1="294" x2="960" y2="294" stroke="#38bdf8" stroke-opacity="0.067" stroke-width="1"/>
-    <line x1="0" y1="314" x2="960" y2="314" stroke="#38bdf8" stroke-opacity="0.087" stroke-width="1"/>
-    <line x1="0" y1="338" x2="960" y2="338" stroke="#38bdf8" stroke-opacity="0.110" stroke-width="1"/>
-    <circle cx="78" cy="62" r="1.1" fill="#e2e8f0" fill-opacity="0.45"/>
-    <circle cx="144" cy="38" r="0.9" fill="#e2e8f0" fill-opacity="0.3"/>
-    <circle cx="262" cy="92" r="0.8" fill="#e2e8f0" fill-opacity="0.28"/>
-    <circle cx="412" cy="46" r="1.2" fill="#e2e8f0" fill-opacity="0.4"/>
-    <circle cx="528" cy="74" r="0.9" fill="#e2e8f0" fill-opacity="0.35"/>
-    <circle cx="602" cy="44" r="1.0" fill="#e2e8f0" fill-opacity="0.35"/>
-    <circle cx="718" cy="28" r="1.3" fill="#e2e8f0" fill-opacity="0.42"/>
-    <circle cx="866" cy="62" r="1.1" fill="#e2e8f0" fill-opacity="0.42"/>
-    <circle cx="912" cy="138" r="0.9" fill="#e2e8f0" fill-opacity="0.32"/>
-    <circle cx="890" cy="224" r="1.2" fill="#e2e8f0" fill-opacity="0.35"/>
-    <circle cx="54" cy="198" r="0.9" fill="#e2e8f0" fill-opacity="0.28"/>
-    <circle cx="192" cy="260" r="0.8" fill="#e2e8f0" fill-opacity="0.25"/>
-    <circle cx="560" cy="240" r="1.0" fill="#e2e8f0" fill-opacity="0.32"/>
-    <circle cx="344" cy="286" r="0.9" fill="#e2e8f0" fill-opacity="0.22"/>
-    <circle cx="812" cy="288" r="1.1" fill="#e2e8f0" fill-opacity="0.28"/>
+    <!-- Crisp executive top ribbon -->
+    <rect x="0" y="0" width="960" height="4" fill="url(#lh-beam)"/>
 
-    <!-- Top & bottom cinematic light beams -->
-    <rect x="0" y="0" width="960" height="2.5" fill="url(#h-beam)"/>
-    <rect x="0" y="354.5" width="960" height="1.5" fill="url(#h-beam)" opacity="0.45"/>
-
-    <!-- Top bar -->
-    <g transform="translate(48, 32)">
-      <rect x="0" y="0" width="240" height="26" rx="13" fill="#082f49" fill-opacity="0.65" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="1"/>
-      <circle cx="15" cy="13" r="6" fill="#22d3ee" fill-opacity="0.18">
-        <animate attributeName="r" values="4.5;7.5;4.5" dur="2.8s" repeatCount="indefinite"/>
-        <animate attributeName="fill-opacity" values="0.32;0.06;0.32" dur="2.8s" repeatCount="indefinite"/>
+    <!-- Top status & index row -->
+    <g transform="translate(48, 30)">
+      <rect width="244" height="28" rx="14" fill="#ffffff" stroke="#c7d2fe" stroke-width="1.2"/>
+      <circle cx="16" cy="14" r="6" fill="#059669" fill-opacity="0.18">
+        <animate attributeName="r" values="4.5;7.5;4.5" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="fill-opacity" values="0.28;0.05;0.28" dur="2.6s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="15" cy="13" r="3.2" fill="#34d399"/>
-      <text x="27" y="17" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" font-weight="600" letter-spacing="1.0" fill="#a5f3fc">AVAILABLE FOR OPPORTUNITIES</text>
+      <circle cx="16" cy="14" r="3.4" fill="#059669"/>
+      <text x="29" y="18" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" font-weight="700" letter-spacing="0.95" fill="#3730a3">AVAILABLE FOR OPPORTUNITIES</text>
     </g>
-    <text x="912" y="49" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" letter-spacing="1.2" fill="#64748b">PROFILE // 2026  ·  GIZA, EG</text>
-    <line x1="48" y1="74" x2="912" y2="74" stroke="#1e293b" stroke-opacity="0.85" stroke-width="1"/>
+    <text x="912" y="48" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="600" letter-spacing="1.2" fill="#475569">PROFILE // 2026  ·  GIZA, EG</text>
+    <line x1="48" y1="74" x2="912" y2="74" stroke="#cbd5e1" stroke-width="1"/>
 
-    <!-- Right-side cinematic orbital HUD sculpture -->
-    <g transform="translate(646, 98)">
-      <!-- Back ambient glow disc -->
-      <circle cx="132" cy="100" r="108" fill="#22d3ee" fill-opacity="0.06"/>
-      <circle cx="132" cy="100" r="88" fill="none" stroke="url(#h-orb)" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 6"/>
-      <circle cx="132" cy="100" r="64" fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1"/>
-      <!-- Tilted orbital ellipses -->
-      <ellipse cx="132" cy="100" rx="98" ry="34" transform="rotate(-22 132 100)" fill="none" stroke="#22d3ee" stroke-opacity="0.48" stroke-width="1.2"/>
-      <ellipse cx="132" cy="100" rx="94" ry="30" transform="rotate(28 132 100)" fill="none" stroke="#818cf8" stroke-opacity="0.42" stroke-width="1.2"/>
-      <ellipse cx="132" cy="100" rx="52" ry="92" transform="rotate(14 132 100)" fill="none" stroke="#60a5fa" stroke-opacity="0.25" stroke-width="1"/>
-      <!-- Core NAF monogram glass medallion -->
-      <circle cx="132" cy="100" r="36" fill="#091126" stroke="url(#h-orb)" stroke-width="1.6"/>
-      <circle cx="132" cy="100" r="31" fill="url(#h-glass)"/>
-      <text x="132" y="106" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="700" letter-spacing="2.5" fill="#e0f2fe">NAF</text>
-      <!-- Orbiting glowing nodes -->
-      <circle cx="46" cy="134" r="4.5" fill="#22d3ee"/>
-      <circle cx="46" cy="134" r="9" fill="#22d3ee" fill-opacity="0.2"/>
-      <circle cx="215" cy="64" r="4" fill="#818cf8"/>
-      <circle cx="215" cy="64" r="8" fill="#818cf8" fill-opacity="0.22"/>
-      <circle cx="164" cy="186" r="3.2" fill="#34d399"/>
+    <!-- Right-side bright architectural orbital HUD -->
+    <g transform="translate(640, 96)">
+      <circle cx="136" cy="100" r="108" fill="#ffffff" fill-opacity="0.52" stroke="#cbd5e1" stroke-opacity="0.7" stroke-width="1"/>
+      <circle cx="136" cy="100" r="88" fill="none" stroke="url(#lh-medallion)" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="4 6"/>
+      <ellipse cx="136" cy="100" rx="98" ry="34" transform="rotate(-22 136 100)" fill="none" stroke="#4f46e5" stroke-opacity="0.45" stroke-width="1.4"/>
+      <ellipse cx="136" cy="100" rx="94" ry="30" transform="rotate(28 136 100)" fill="none" stroke="#0891b2" stroke-opacity="0.45" stroke-width="1.4"/>
+      <!-- Center gradient medallion -->
+      <circle cx="136" cy="100" r="38" fill="url(#lh-medallion)"/>
+      <circle cx="136" cy="100" r="34" fill="none" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text x="136" y="106" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="800" letter-spacing="2.4" fill="#ffffff">NAF</text>
+      <!-- Accent nodes -->
+      <circle cx="48" cy="134" r="5" fill="#0891b2" stroke="#ffffff" stroke-width="2"/>
+      <circle cx="220" cy="64" r="5" fill="#4f46e5" stroke="#ffffff" stroke-width="2"/>
+      <circle cx="168" cy="186" r="4" fill="#059669" stroke="#ffffff" stroke-width="1.5"/>
 
-      <!-- Floating glass stat chips -->
-      <g transform="translate(152, 8)">
-        <rect width="108" height="44" rx="10" fill="#0a1226" fill-opacity="0.88" stroke="#334155" stroke-width="1"/>
-        <text x="12" y="21" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">3.68 <tspan font-size="10.5" fill="#64748b">/ 4.0</tspan></text>
-        <text x="12" y="35" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="0.9" fill="#38bdf8">CS &amp; AI HONORS</text>
+      <!-- Crisp elevated white stat cards -->
+      <g transform="translate(154, 6)">
+        <rect width="114" height="48" rx="11" fill="#ffffff" stroke="#c7d2fe" stroke-width="1.2"/>
+        <rect x="0" y="0" width="114" height="2.5" rx="1.2" fill="url(#lh-beam)"/>
+        <text x="13" y="24" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a">3.68 <tspan font-size="10.5" font-weight="600" fill="#64748b">/ 4.0</tspan></text>
+        <text x="13" y="39" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.6" font-weight="700" letter-spacing="0.8" fill="#4f46e5">CS &amp; AI HONORS</text>
       </g>
-      <g transform="translate(-14, 152)">
-        <rect width="118" height="44" rx="10" fill="#0a1226" fill-opacity="0.88" stroke="#334155" stroke-width="1"/>
-        <text x="12" y="21" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">613+ <tspan font-size="10" fill="#34d399">commits</tspan></text>
-        <text x="12" y="35" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="0.9" fill="#94a3b8">LAST 12 MONTHS</text>
+      <g transform="translate(-14, 150)">
+        <rect width="124" height="48" rx="11" fill="#ffffff" stroke="#bae6fd" stroke-width="1.2"/>
+        <rect x="0" y="0" width="124" height="2.5" rx="1.2" fill="url(#lh-beam)"/>
+        <text x="13" y="24" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a">613+ <tspan font-size="10" font-weight="700" fill="#059669">commits</tspan></text>
+        <text x="13" y="39" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.6" font-weight="700" letter-spacing="0.8" fill="#0284c7">LAST 12 MONTHS</text>
       </g>
     </g>
 
-    <!-- Left hero typography -->
+    <!-- Left display typography -->
     <g transform="translate(48, 114)">
-      <text x="0" y="0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#38bdf8">FULL-STACK &amp; AI ENGINEER</text>
-      <text x="0" y="56" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="700" letter-spacing="-1.6" fill="url(#h-name)">Nancy Abdullah</text>
-      <text x="0" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="0.3" fill="#94a3b8">Fathy</text>
-      <line x1="68" y1="89" x2="128" y2="89" stroke="url(#h-beam)" stroke-width="1.5"/>
-      <text x="140" y="94" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="0.8" fill="#67e8f9">@nancy-abduallh</text>
+      <text x="0" y="0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#4f46e5">FULL-STACK &amp; AI ENGINEER</text>
+      <text x="0" y="56" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.6" fill="url(#lh-name)">Nancy Abdullah</text>
+      <text x="0" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="0.2" fill="#334155">Fathy</text>
+      <line x1="68" y1="89" x2="128" y2="89" stroke="url(#lh-beam)" stroke-width="2.2" stroke-linecap="round"/>
+      <text x="140" y="94" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.2" font-weight="600" letter-spacing="0.6" fill="#0369a1">@nancy-abduallh</text>
 
-      <text x="0" y="136" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.8" fill="#cbd5e1">Architecting fast, type-safe web platforms, immersive 3D experiences,</text>
-      <text x="0" y="159" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.8" fill="#cbd5e1">and production machine learning pipelines.</text>
+      <text x="0" y="136" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.8" font-weight="500" fill="#334155">Architecting fast, type-safe web platforms, immersive 3D experiences,</text>
+      <text x="0" y="159" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.8" font-weight="500" fill="#475569">and production machine learning pipelines.</text>
     </g>
 
     <!-- Bottom metadata bar -->
-    <line x1="48" y1="312" x2="912" y2="312" stroke="#1e293b" stroke-opacity="0.7" stroke-width="1"/>
-    <text x="48" y="335" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" letter-spacing="1.0" fill="#94a3b8">TYPESCRIPT  ·  NEXT.JS  ·  REACT  ·  LARAVEL  ·  THREE.JS  ·  PYTHON  ·  GENAI</text>
-    <text x="912" y="335" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" letter-spacing="1.0" fill="#64748b">HELWAN UNIVERSITY  ·  50+ REPOS</text>
+    <line x1="48" y1="312" x2="912" y2="312" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="48" y="335" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="600" letter-spacing="0.95" fill="#334155">TYPESCRIPT  ·  NEXT.JS  ·  REACT  ·  LARAVEL  ·  THREE.JS  ·  PYTHON  ·  GENAI</text>
+    <text x="912" y="335" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="600" letter-spacing="0.95" fill="#4f46e5">HELWAN UNIVERSITY  ·  51 REPOS</text>
 
-    <!-- Outer crisp border -->
-    <rect x="0.75" y="0.75" width="958.5" height="354.5" rx="19.25" ry="19.25" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="0.8" y="0.8" width="958.4" height="354.4" rx="19.2" fill="none" stroke="#c7d6ee" stroke-width="1.6"/>
   </g>
 </svg>

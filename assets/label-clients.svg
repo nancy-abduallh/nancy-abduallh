@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="30" viewBox="0 0 960 30" role="img" aria-label="Live Production Platforms">
-  <line x1="20" y1="15" x2="352" y2="15" stroke="#1e293b" stroke-width="1"/>
-  <circle cx="364" cy="15" r="2.6" fill="#22d3ee"/>
-  <text x="480" y="19" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" font-weight="700" letter-spacing="2.2" fill="#64748b">LIVE PRODUCTION PLATFORMS</text>
-  <circle cx="596" cy="15" r="2.6" fill="#818cf8"/>
-  <line x1="608" y1="15" x2="940" y2="15" stroke="#1e293b" stroke-width="1"/>
+  <line x1="20" y1="15" x2="348" y2="15" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="360" cy="15" r="3" fill="#4f46e5"/>
+  <text x="480" y="19" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" font-weight="700" letter-spacing="2.1" fill="#475569">LIVE PRODUCTION PLATFORMS</text>
+  <circle cx="600" cy="15" r="3" fill="#0891b2"/>
+  <line x1="612" y1="15" x2="940" y2="15" stroke="#cbd5e1" stroke-width="1.2"/>
 </svg>
