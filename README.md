@@ -65,3 +65,4 @@
 <a href="mailto:nancyabdo857@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Let's build something extraordinary — Get in Touch" /></a>
 
 </div>
+
